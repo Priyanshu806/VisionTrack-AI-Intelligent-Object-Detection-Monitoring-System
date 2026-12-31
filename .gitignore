@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Storage (keep folders via .gitkeep, ignore uploaded/generated media)
+storage/uploads/images/*
+storage/uploads/videos/*
+storage/results/images/*
+storage/results/videos/*
+!storage/uploads/images/.gitkeep
+!storage/uploads/videos/.gitkeep
+!storage/results/images/.gitkeep
+!storage/results/videos/.gitkeep
+
+# YOLO model weights (large binary files, downloaded automatically)
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
